@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "description": "MCP server for accessing Rasmio API - search and retrieve Iranian company information by national ID",
-  "author": "",
+  "author": "Hossein Boustani <eng.boustani@gmail.com>",
   "license": "MIT",
   "keywords": [
     "mcp",
